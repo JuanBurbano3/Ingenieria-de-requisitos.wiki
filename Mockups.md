@@ -1,1 +1,7 @@
-![](![Captura de pantalla 2023-10-06 084346](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/90feac8a-8875-455c-a64f-4c3d24459e5b))
+![6a0997f3-1293-4719-b717-4962aa6a065b](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/0e87a238-ebad-4899-ad72-9ea459b10146)
+![5e06401c-9f6e-4d5d-8bf0-bd82e3d69515](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/0fdaf60b-e600-4a22-a4a2-c9f6948271b5)
+![3e13320d-c7c0-46c4-9d8e-0e719b7ba0a8](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/d26e0cbf-b375-4f36-b092-d99d685f4cf8)
+![98b4b2ed-b5b3-4af9-bbbd-c85f8c419d5e](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/9ba53874-96ea-4c27-b04d-8078a261e153)
+![ec432176-1aad-4f5f-8e13-8c0eeb42f8ec](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/b913f450-0d0a-4d83-b147-7f4c4b663acd)
+![873f48bc-c03b-4151-a008-bb3855a5c927](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/ec87da3a-e484-4368-969d-6fb948a39e3b)
+![715c50ac-2530-4920-8e00-12e6fbbee7c8](https://github.com/JuanBurbano3/Ingenieria-de-requisitos/assets/134171695/be838ebe-147d-4027-b543-e9a346729126)
